@@ -3301,6 +3301,110 @@
    "updatedAt": 1793648377058,
    "cookedCount": 0,
    "lastCooked": null
+  },
+  {
+   "id": "suesskartoffel-brownies",
+   "title": "Süßkartoffel-Brownies (vegan & zuckerfrei)",
+   "source": "https://www.backenmachtgluecklich.de/rezepte/gesunde-suesskartoffel-brownies-vegan-zuckerfrei.html",
+   "art": "Backen",
+   "meal": "Kuchen & Gebäck",
+   "time": 65,
+   "servings": 16,
+   "cuisine": "International",
+   "mealprep": true,
+   "equipment": [
+    "ofen",
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 450,
+     "unit": "g",
+     "name": "Süßkartoffel (geschält gewogen)"
+    },
+    {
+     "amount": 130,
+     "unit": "g",
+     "name": "Datteln, weich oder frisch"
+    },
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "sehr reife Banane"
+    },
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "gemahlene Mandeln"
+    },
+    {
+     "amount": 2,
+     "unit": "EL",
+     "name": "Kokosöl"
+    },
+    {
+     "amount": 80,
+     "unit": "g",
+     "name": "Haferflocken, zu Mehl gemahlen (ggf. glutenfrei)"
+    },
+    {
+     "amount": 3,
+     "unit": "EL",
+     "name": "Backkakao"
+    },
+    {
+     "amount": 2,
+     "unit": "TL",
+     "name": "Backpulver"
+    },
+    {
+     "amount": 60,
+     "unit": "g",
+     "name": "Mandelmus (Topping, optional)"
+    },
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "Datteln, weich oder frisch (Topping)"
+    },
+    {
+     "amount": 1.5,
+     "unit": "EL",
+     "name": "Backkakao (Topping)"
+    },
+    {
+     "amount": 1,
+     "unit": "EL",
+     "name": "Hafer- oder Mandelmilch (Topping)"
+    }
+   ],
+   "steps": [
+    "Süßkartoffel würfeln und in wenig Wasser etwa 10 Minuten weich köcheln, dann abgießen.",
+    "Datteln mit heißem Wasser übergießen und nach 5 Minuten abgießen. Banane zerdrücken.",
+    "Süßkartoffel etwas abkühlen lassen und mit Datteln und Banane fein pürieren.",
+    "Ofen auf 175 °C Ober-/Unterhitze vorheizen und eine Form (20 × 25 cm) mit Backpapier auslegen.",
+    "Gemahlene Mandeln, Kokosöl, Hafermehl und Kakao zum Püree geben und im Mixer oder Food Processor fein verarbeiten. Zum Schluss das Backpulver unterrühren.",
+    "Teig gleichmäßig in der Form verstreichen und etwa 35 Minuten backen.",
+    "In der Form auskühlen lassen und anschließend in den Kühlschrank stellen.",
+    "Topping (optional): Datteln 10 Minuten in ca. 100 ml heißem Wasser einweichen und abgießen.",
+    "Datteln mit Mandelmus, Kakao und Milch cremig mixen, auf die kalten Brownies streichen und im Kühlschrank aufbewahren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "vegan",
+    "glutenfrei",
+    "zuckerfrei",
+    "gesund"
+   ],
+   "notes": "Form 20 × 25 cm, ergibt ca. 16 Stücke. Weiche oder frische Datteln nehmen, keine normalen getrockneten. Banane nicht einfach weglassen, sie ist wichtig für die Konsistenz. Nicht in Silikon-Muffinförmchen backen. Hält 2–3 Tage im Kühlschrank und lässt sich stückweise einfrieren.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1795814185515,
+   "updatedAt": 1795814185515,
+   "cookedCount": 0,
+   "lastCooked": null
   }
  ]
 }
