@@ -3405,6 +3405,104 @@
    "updatedAt": 1795814185515,
    "cookedCount": 0,
    "lastCooked": null
+  },
+  {
+   "id": "thai-panang-curry-haehnchen",
+   "title": "Panang Curry mit Hähnchen (schnell)",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Hauptgericht",
+   "time": 30,
+   "servings": 4,
+   "cuisine": "Thailändisch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 800,
+     "unit": "g",
+     "name": "Hähnchenbrust oder Hähnchenschenkel"
+    },
+    {
+     "amount": 4,
+     "unit": "EL",
+     "name": "Panang-Currypaste (4–5 EL, je nach Schärfe)"
+    },
+    {
+     "amount": 800,
+     "unit": "ml",
+     "name": "Kokosmilch (2 Dosen)"
+    },
+    {
+     "amount": 1,
+     "unit": "EL",
+     "name": "neutrales Öl"
+    },
+    {
+     "amount": 2,
+     "unit": "EL",
+     "name": "Fischsauce"
+    },
+    {
+     "amount": 2,
+     "unit": "TL",
+     "name": "Palmzucker oder brauner Zucker (2–3 TL)"
+    },
+    {
+     "amount": 6,
+     "unit": "",
+     "name": "Kaffirlimettenblätter (6–8, optional)"
+    },
+    {
+     "amount": 1,
+     "unit": "",
+     "name": "rote Paprika (optional)"
+    },
+    {
+     "amount": 1,
+     "unit": "Handvoll",
+     "name": "Thai-Basilikum (große Handvoll)"
+    },
+    {
+     "amount": 1,
+     "unit": "",
+     "name": "Limette (optional)"
+    },
+    {
+     "amount": 2,
+     "unit": "EL",
+     "name": "Erdnüsse, fein gemahlen (optional)"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Jasminreis als Beilage"
+    }
+   ],
+   "steps": [
+    "Öl im Wok oder großen Topf erhitzen, die Currypaste hineingeben und 1–2 Minuten anbraten, bis sie intensiv duftet.",
+    "Etwa 200 ml vom cremigen Teil der Kokosmilch dazugeben, mit der Paste verrühren und kurz köcheln lassen.",
+    "Hähnchen in mundgerechte Streifen schneiden, in die Currymischung geben und gut vermengen.",
+    "Restliche Kokosmilch, Kaffirlimettenblätter und Paprika dazugeben. Bei mittlerer bis niedriger Hitze 10–15 Minuten köcheln, bis das Hähnchen vollständig durchgegart ist.",
+    "Mit Fischsauce und Palmzucker abschmecken, nach Belieben Erdnüsse und etwas Limettensaft dazugeben. Das Curry soll cremig, leicht süßlich, würzig und angenehm scharf sein.",
+    "Herd ausschalten und das Thai-Basilikum unterheben. Mit Jasminreis servieren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "schnell",
+    "scharf"
+   ],
+   "notes": "4–5 Portionen · Einfach\n\nTipp für Restaurantgeschmack: Panang Curry soll deutlich dicker sein als ein normales rotes Thai-Curry.\n• Nicht zu viel Wasser verwenden.\n• Kokosmilch langsam einkochen lassen.\n• Lieber erst 4 EL Currypaste nehmen und später nachwürzen.\n• Auf die Balance aus salzig (Fischsauce), süß (Palmzucker) und würzig (Currypaste) achten.",
+   "photo": null,
+   "parentId": "thai-panang-curry",
+   "author": "Claude",
+   "createdAt": 1797277297646,
+   "updatedAt": 1797277297646,
+   "cookedCount": 0,
+   "lastCooked": null
   }
  ]
 }
