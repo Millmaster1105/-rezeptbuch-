@@ -3503,6 +3503,83 @@
    "updatedAt": 1797277297646,
    "cookedCount": 0,
    "lastCooked": null
+  },
+  {
+   "id": "creme-brulee",
+   "title": "Crème brûlée",
+   "source": "https://www.chefkoch.de/rezepte/279041105901002/Creme-brulee.html?portionen=6",
+   "art": "Backen",
+   "meal": "Dessert",
+   "time": 75,
+   "servings": 6,
+   "cuisine": "Französisch",
+   "mealprep": true,
+   "equipment": [
+    "ofen",
+    "sonstiges"
+   ],
+   "ingredients": [
+    {
+     "amount": 600,
+     "unit": "ml",
+     "name": "Sahne, mit hohem Fettgehalt (z. B. Konditorsahne 35 %)"
+    },
+    {
+     "amount": 210,
+     "unit": "ml",
+     "name": "Vollmilch"
+    },
+    {
+     "amount": 127.5,
+     "unit": "g",
+     "name": "Zucker, braun oder weiß"
+    },
+    {
+     "amount": 7.5,
+     "unit": "",
+     "name": "Eigelb (Kl. M)"
+    },
+    {
+     "amount": 1.5,
+     "unit": "",
+     "name": "Vanilleschoten, davon das Mark (evtl. etwas flüssige Vanilleessenz)"
+    },
+    {
+     "amount": 1.5,
+     "unit": "TL",
+     "name": "Zitronenabrieb, fein, von einer Bio-Zitrone"
+    },
+    {
+     "amount": 6,
+     "unit": "EL",
+     "name": "feiner weißer Zucker zum Karamellisieren"
+    }
+   ],
+   "steps": [
+    "Sahne, Milch und Eigelb verquirlen und dann mit den restlichen Zutaten mischen. Den Zucker nie direkt auf das unverquirlte Eigelb geben, sonst entstehen kleine Krümel, die sich nicht mehr auflösen.",
+    "Nur glatt verrühren, nicht schaumig schlagen. Mindestens 30 Minuten ziehen lassen (geht auch über Nacht).",
+    "Ofen auf 150 °C Ober-/Unterhitze vorheizen.",
+    "Masse in 6 kleine ofenfeste Förmchen (ca. 150 ml) füllen und in die Fettpfanne auf die mittlere Schiene stellen.",
+    "Fettpfanne vorsichtig bis zum Rand mit kochendem Wasser füllen, ohne dass Wasser in die Förmchen schwappt. 55 Minuten stocken lassen. Die Oberseite darf etwas blasig und braun werden.",
+    "Förmchen auskühlen lassen (direkt aus dem Ofen ist die Creme noch wabbelig) und mindestens 2 Stunden im Kühlschrank durchkühlen, gern über Nacht.",
+    "Vor dem Karamellisieren kurz ins Gefrierfach stellen, damit die Creme richtig kalt ist.",
+    "Auf jedes Förmchen ca. 1 EL feinen weißen Zucker streuen (brauner Zucker geht auch, verbrennt aber schneller).",
+    "Mit dem Küchengasbrenner karamellisieren, dabei den Brenner ständig hin und her bewegen, damit der Zucker gleichmäßig schmilzt und nicht schwarz und bitter wird. Sofort servieren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Gasbrenner",
+    "Wasserbad"
+   ],
+   "notes": "Dazu nötig: 6 kleine ofenfeste Förmchen (ca. 150 ml), eine tiefe Fettpfanne oder große Auflaufform und ein Küchengasbrenner. Plus mind. 30 Min. Ziehzeit und 2–4 Std. Kühlzeit. Eigelb auf 7–8 runden. Die Creme hält ca. 3 Tage im Kühlschrank, den Zucker erst kurz vor dem Servieren karamellisieren. Passt gut zu Himbeeren, Blaubeeren, Orangenfilets oder Mango. Die ausgekratzte Vanilleschote in ein Zuckerglas geben, das ergibt selbst gemachten Vanillezucker.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1797949334300,
+   "updatedAt": 1797949334300,
+   "cookedCount": 0,
+   "lastCooked": null
   }
  ]
 }
