@@ -3580,6 +3580,1052 @@
    "updatedAt": 1797949334300,
    "cookedCount": 0,
    "lastCooked": null
+  },
+  {
+   "id": "frankfurter-gruene-sosse",
+   "title": "Frankfurter Grüne Soße",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 20,
+   "servings": 6,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "sonstiges"
+   ],
+   "ingredients": [
+    {
+     "amount": 1,
+     "unit": "Bund",
+     "name": "Petersilie"
+    },
+    {
+     "amount": 1,
+     "unit": "Bund",
+     "name": "Schnittlauch"
+    },
+    {
+     "amount": 0.5,
+     "unit": "Bund",
+     "name": "Sauerampfer"
+    },
+    {
+     "amount": 0.5,
+     "unit": "Bund",
+     "name": "Boretsch"
+    },
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "Kresse"
+    },
+    {
+     "amount": 0.5,
+     "unit": "Bund",
+     "name": "Kerbel"
+    },
+    {
+     "amount": 0.5,
+     "unit": "Bund",
+     "name": "Pimpinelle"
+    },
+    {
+     "amount": 4,
+     "unit": "",
+     "name": "Eier, hart gekocht"
+    },
+    {
+     "amount": 400,
+     "unit": "g",
+     "name": "saure Sahne"
+    },
+    {
+     "amount": 400,
+     "unit": "g",
+     "name": "Crème fraîche"
+    },
+    {
+     "amount": 2,
+     "unit": "EL",
+     "name": "Weißweinessig"
+    },
+    {
+     "amount": 2,
+     "unit": "EL",
+     "name": "Sonnenblumenöl"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Meersalz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Pfeffer aus der Mühle"
+    }
+   ],
+   "steps": [
+    "Eier ca. 10 Minuten hart kochen, abschrecken und schälen.",
+    "Kräuter grob klein schneiden und in den Mixer geben.",
+    "Saure Sahne und Crème fraîche dazugeben und so lange mixen, bis eine grüne Soße entstanden ist.",
+    "Eier klein schneiden und unterheben.",
+    "Mit Essig, Öl, Salz und Pfeffer abschmecken."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "vegetarisch",
+    "kalt"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl stand nicht auf dem Blatt, 6 ist geschätzt. Essig und Öl werden im Kursblatt nur beim Abschmecken genannt. Klassisch zu Pellkartoffeln und Eiern.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281877,
+   "updatedAt": 1798393281877,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "hirschkeulensteak-nussmantel",
+   "title": "Hirschkeulensteak im Nussmantel mit Schokoladensoße, Klößen und Schwarzwurzeln",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Hauptgericht",
+   "time": 60,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "pfanne",
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 720,
+     "unit": "g",
+     "name": "Hirschkeule mit Knochen"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Nüsse nach Belieben, gehackt"
+    },
+    {
+     "amount": 1.5,
+     "unit": "",
+     "name": "Eier, verquirlt (1–2)"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Pfeffer"
+    }
+   ],
+   "steps": [
+    "Reihenfolge laut Kursnotiz: 1. Schokoladensoße, 2. Schwarzwurzeln, 3. Hirschsteaks, 4. Klöße (Rezepte unten unter „Varianten“). Die Kartoffeln für die Klöße am Vortag kochen.",
+    "Hirschkeule von Knochen und Sehnen befreien und 8 Steaks à ca. 90 g schneiden.",
+    "Steaks im verquirlten Ei wälzen und mit den gehackten Nüssen panieren.",
+    "Von beiden Seiten langsam und nur kurz anbraten.",
+    "Dann im Ofen bei 50 °C warm halten, bis alles fertig ist.",
+    "Auf der Schokoladensoße mit Klößen und Schwarzwurzeln servieren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "Wild",
+    "Festessen"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Originalrezept für 4 Personen. Handschriftlich für 6 Personen angepasst: Schokoladensoße doppelt, 1,5 kg Kartoffeln für die Klöße, 1 kg Schwarzwurzeln. Notiz am Rand: kurz braten, dann bei 50 °C warm halten.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281878,
+   "updatedAt": 1798393281878,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "hirsch-schokoladensosse",
+   "title": "Herzhafte Schokoladensoße (zu Wild)",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 15,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 55,
+     "unit": "ml",
+     "name": "Glace (Fleischextrakt)"
+    },
+    {
+     "amount": 160,
+     "unit": "ml",
+     "name": "Brühe (Fleisch- oder Gemüsebrühe)"
+    },
+    {
+     "amount": 3,
+     "unit": "cl",
+     "name": "Löwenzahnblütensirup"
+    },
+    {
+     "amount": 25,
+     "unit": "g",
+     "name": "Kuvertüre 70 %"
+    },
+    {
+     "amount": 130,
+     "unit": "g",
+     "name": "Butter, handwarm"
+    }
+   ],
+   "steps": [
+    "Glace, Brühe und Löwenzahnblütensirup 5–6 Minuten leicht köcheln lassen.",
+    "Handwarme Butter und Kuvertüre mit dem Zauberstab einrühren, bis eine sämige Soße entstanden ist."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "Wild"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Auf dem Blatt steht „0,13 g Butter“, gemeint sind 0,13 kg wie bei der Dunklen Soße. Für 6 Personen laut Notiz die doppelte Menge. Glace: siehe eigenes Rezept.",
+   "photo": null,
+   "parentId": "hirschkeulensteak-nussmantel",
+   "author": "Claude",
+   "createdAt": 1798393281879,
+   "updatedAt": 1798393281879,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "kartoffelkloesse",
+   "title": "Kartoffelklöße",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 40,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 2,
+     "unit": "kg",
+     "name": "Pellkartoffeln vom Vortag"
+    },
+    {
+     "amount": 200,
+     "unit": "g",
+     "name": "Mehl"
+    },
+    {
+     "amount": 2,
+     "unit": "",
+     "name": "Eier"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Muskat"
+    }
+   ],
+   "steps": [
+    "Kartoffeln schälen und durch die Spätzlepresse drücken.",
+    "Mit Mehl, Eiern, Salz und Muskat vermischen.",
+    "Klöße formen.",
+    "In kochendem Salzwasser ca. 15 Minuten ziehen lassen. Das Wasser darf nicht mehr kochen, nur simmern."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Beilage",
+    "Soßen-Kochkurs"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Für das Hirsch-Menü für 6 Personen wurden laut Notiz 1,5 kg Kartoffeln genommen. Die Portionszahl stand nicht dabei, 4 ist geschätzt.",
+   "photo": null,
+   "parentId": "hirschkeulensteak-nussmantel",
+   "author": "Claude",
+   "createdAt": 1798393281880,
+   "updatedAt": 1798393281880,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "gebratene-schwarzwurzeln",
+   "title": "Gebratene Schwarzwurzeln",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 30,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "pfanne"
+   ],
+   "ingredients": [
+    {
+     "amount": 600,
+     "unit": "g",
+     "name": "Schwarzwurzeln"
+    },
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "Zwiebeln"
+    },
+    {
+     "amount": 2,
+     "unit": "cl",
+     "name": "Olivenöl"
+    },
+    {
+     "amount": 45,
+     "unit": "g",
+     "name": "Butter"
+    },
+    {
+     "amount": 35,
+     "unit": "g",
+     "name": "Petersilie"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Pfeffer"
+    }
+   ],
+   "steps": [
+    "Zwiebel in kleine Würfel schneiden.",
+    "Schwarzwurzeln schälen, waschen und in feine Scheiben schneiden.",
+    "Zwiebelwürfel in Olivenöl anschwitzen, Schwarzwurzeln zugeben und kurz anbraten.",
+    "Hitze reduzieren, mit Salz und Pfeffer würzen und im eigenen Saft etwas schmoren lassen.",
+    "Butter zugeben, gut umrühren und nochmals abschmecken.",
+    "Zum Schluss die fein gehackte Petersilie untermischen."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Beilage",
+    "vegetarisch",
+    "Soßen-Kochkurs"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Für 6 Personen laut Notiz 1 kg Schwarzwurzeln. Tipp: Beim Schälen Handschuhe tragen, der Saft färbt.",
+   "photo": null,
+   "parentId": "hirschkeulensteak-nussmantel",
+   "author": "Claude",
+   "createdAt": 1798393281881,
+   "updatedAt": 1798393281881,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "glace-grundsosse",
+   "title": "Glace (Grundsoße aus Kalbsknochen)",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 360,
+   "servings": 10,
+   "cuisine": "Deutsch",
+   "mealprep": true,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Kalbsknochen und -parüren, klein gehackt"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Öl"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Röstgemüse (Zwiebel, Karotte, Sellerie, Lauch)"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Tomatenpüree"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Wasser"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Gewürze (z. B. Lorbeer, Pfefferkörner, Wacholder, Thymian)"
+    }
+   ],
+   "steps": [
+    "Kleingehackte Kalbsknochen und -parüren in Öl anrösten.",
+    "Röstgemüse zugeben. Wenn alles gut gebräunt ist, Tomatenpüree zugeben und noch kurz mitbraten, nicht zu lange, sonst wird es bitter.",
+    "Dreimal mit Wasser ablöschen und einkochen lassen, dabei gut am Boden rühren, damit sich alle Röstpartikel lösen.",
+    "Mit Wasser auffüllen und einige Stunden langsam auskochen, zwischendurch das Fett abschöpfen. 1 Stunde vor Ende die Gewürze zugeben.",
+    "Alles durch ein Tuch abgießen.",
+    "Die Brühe auf ca. 1/5 reduzieren, bis eine geleeartige Masse entstanden ist."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "Grundrezept"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Auf dem Kursblatt ohne Mengenangaben. Hält im Kühlschrank mehrere Wochen und dient als Grundsoße für alle dunklen Soßen und Rahmsoßen.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281882,
+   "updatedAt": 1798393281882,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "dunkle-sosse",
+   "title": "Dunkle Soße",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 10,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 55,
+     "unit": "ml",
+     "name": "Glace"
+    },
+    {
+     "amount": 160,
+     "unit": "ml",
+     "name": "Brühe"
+    },
+    {
+     "amount": 80,
+     "unit": "ml",
+     "name": "Geschmackszugabe (Preiselbeeren, Rotwein usw.)"
+    },
+    {
+     "amount": 130,
+     "unit": "g",
+     "name": "Butter, handwarm"
+    }
+   ],
+   "steps": [
+    "Glace, Brühe und Geschmackszugabe 4–5 Minuten leicht köcheln lassen.",
+    "Handwarme Butter mit dem Mixstab einrühren, bis eine sämige Soße entstanden ist."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl geschätzt (gleiche Mengen wie die Schokoladensoße für 4 Personen).",
+   "photo": null,
+   "parentId": "glace-grundsosse",
+   "author": "Claude",
+   "createdAt": 1798393281883,
+   "updatedAt": 1798393281883,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "pilzrahmsosse-getrocknet",
+   "title": "Pilzrahmsoße von getrockneten Pilzen",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 15,
+   "servings": 2,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 10,
+     "unit": "g",
+     "name": "Butter"
+    },
+    {
+     "amount": 30,
+     "unit": "g",
+     "name": "getrocknete Pilze (z. B. Morcheln), eingeweicht"
+    },
+    {
+     "amount": 1,
+     "unit": "Schuss",
+     "name": "Cognac"
+    },
+    {
+     "amount": 10,
+     "unit": "cl",
+     "name": "Einweichbrühe der Pilze"
+    },
+    {
+     "amount": 20,
+     "unit": "cl",
+     "name": "Sahne"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Pfeffer"
+    },
+    {
+     "amount": 60,
+     "unit": "g",
+     "name": "Butterflocken, kalt"
+    }
+   ],
+   "steps": [
+    "Eingeweichte Pilze fein hacken und in der Butter anschwitzen.",
+    "Mit Cognac ablöschen und mit der Einweichbrühe auffüllen.",
+    "Kurz aufkochen, die Sahne zufügen und 4–5 Minuten köcheln lassen.",
+    "Abschmecken und mit dem Schneebesen die kalten Butterflocken einrühren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "Pilze"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Statt Morcheln gehen auch andere Pilze. Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281884,
+   "updatedAt": 1798393281884,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "pilzrahmsosse-frisch",
+   "title": "Pilzrahmsoße von frischen Pilzen",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 20,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "pfanne"
+   ],
+   "ingredients": [
+    {
+     "amount": 300,
+     "unit": "g",
+     "name": "Pilze"
+    },
+    {
+     "amount": 300,
+     "unit": "ml",
+     "name": "Sahne"
+    },
+    {
+     "amount": 80,
+     "unit": "g",
+     "name": "Zwiebeln"
+    },
+    {
+     "amount": 150,
+     "unit": "g",
+     "name": "Butter"
+    },
+    {
+     "amount": 2,
+     "unit": "cl",
+     "name": "Cognac"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "weißer Pfeffer"
+    }
+   ],
+   "steps": [
+    "Pilze putzen, Zwiebel in Würfel schneiden.",
+    "Zwiebelwürfel in 70 g Butter glasig anschwitzen, Pilze zugeben und mit anschwitzen.",
+    "Mit Cognac ablöschen und mit der Sahne auffüllen.",
+    "Aufkochen und die Pilze herausnehmen.",
+    "Soße 8–10 Minuten bei schwacher Hitze einkochen lassen.",
+    "Mit Salz und Pfeffer würzen und die restliche Butter einarbeiten.",
+    "Pilze wieder zugeben, erwärmen und servieren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "Pilze",
+    "vegetarisch"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281885,
+   "updatedAt": 1798393281885,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "schnittlauchrahmsosse",
+   "title": "Schnittlauchrahmsoße",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 15,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 200,
+     "unit": "ml",
+     "name": "Gemüsebrühe"
+    },
+    {
+     "amount": 200,
+     "unit": "ml",
+     "name": "Sahne"
+    },
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "Butter"
+    },
+    {
+     "amount": 30,
+     "unit": "g",
+     "name": "Schnittlauch"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    }
+   ],
+   "steps": [
+    "Sahne mit der Gemüsebrühe um die Hälfte einkochen.",
+    "Butter zugeben.",
+    "Schnittlauch klein schneiden und in die Soße geben.",
+    "Mit dem Mixstab mixen und mit Salz abschmecken.",
+    "Ab jetzt nicht mehr kochen lassen, sonst wird der Schnittlauch grau."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "vegetarisch"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Eigene Notiz: Kräuter nicht mitkochen. Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281886,
+   "updatedAt": 1798393281886,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "walnuss-curry-sosse",
+   "title": "Walnuss-Curry-Soße",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 15,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 50,
+     "unit": "g",
+     "name": "Butter"
+    },
+    {
+     "amount": 50,
+     "unit": "g",
+     "name": "Walnüsse"
+    },
+    {
+     "amount": 1,
+     "unit": "TL",
+     "name": "Curry"
+    },
+    {
+     "amount": 200,
+     "unit": "ml",
+     "name": "Gemüsebrühe"
+    },
+    {
+     "amount": 200,
+     "unit": "ml",
+     "name": "Sahne"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    }
+   ],
+   "steps": [
+    "20 g Butter schmelzen und die Walnüsse darin anrösten.",
+    "Mit Curry bestäuben.",
+    "Mit Gemüsebrühe und Sahne ablöschen und 4–5 Minuten leicht köcheln lassen.",
+    "Restliche Butter zugeben, mit Salz würzen und mit dem Mixstab aufmixen."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "vegetarisch"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281887,
+   "updatedAt": 1798393281887,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "linsensosse",
+   "title": "Linsensoße",
+   "source": "",
+   "art": "Kochen",
+   "meal": "Beilage",
+   "time": 30,
+   "servings": 4,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 100,
+     "unit": "g",
+     "name": "Berglinsen"
+    },
+    {
+     "amount": 20,
+     "unit": "g",
+     "name": "Butter"
+    },
+    {
+     "amount": 30,
+     "unit": "g",
+     "name": "Zwiebelwürfelchen"
+    },
+    {
+     "amount": 20,
+     "unit": "g",
+     "name": "Karottenwürfel"
+    },
+    {
+     "amount": 20,
+     "unit": "g",
+     "name": "Lauchwürfel"
+    },
+    {
+     "amount": 20,
+     "unit": "g",
+     "name": "Selleriewürfel"
+    },
+    {
+     "amount": 2,
+     "unit": "cl",
+     "name": "Balsamicoessig"
+    },
+    {
+     "amount": 200,
+     "unit": "ml",
+     "name": "Gemüsebrühe"
+    },
+    {
+     "amount": 200,
+     "unit": "ml",
+     "name": "Sahne"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Salz"
+    },
+    {
+     "amount": null,
+     "unit": "",
+     "name": "Pfeffer"
+    },
+    {
+     "amount": 35,
+     "unit": "g",
+     "name": "Butter zum Binden"
+    }
+   ],
+   "steps": [
+    "Berglinsen 6 Stunden einweichen und abgießen.",
+    "Butter in einem Topf schmelzen und die Zwiebelwürfel glasig anschwitzen.",
+    "Karotten, Lauch und Sellerie zugeben und mit anschwitzen.",
+    "Linsen dazugeben und mit Essig ablöschen.",
+    "Mit Gemüsebrühe und Sahne auffüllen und 12–14 Minuten leicht köcheln lassen.",
+    "Abschmecken und mit der Butter sämig machen."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "vegetarisch"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl geschätzt. Einweichzeit 6 Std. einplanen.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281888,
+   "updatedAt": 1798393281888,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "vanille-sahne-sosse",
+   "title": "Vanille-Sahne-Soße",
+   "source": "",
+   "art": "Backen",
+   "meal": "Dessert",
+   "time": 20,
+   "servings": 6,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "",
+     "name": "Eigelb"
+    },
+    {
+     "amount": 120,
+     "unit": "g",
+     "name": "Roh-Rohr-Zucker"
+    },
+    {
+     "amount": 500,
+     "unit": "ml",
+     "name": "Sahne"
+    },
+    {
+     "amount": 4,
+     "unit": "g",
+     "name": "Vanillepulver"
+    },
+    {
+     "amount": 2,
+     "unit": "g",
+     "name": "Speisestärke (Mondamin)"
+    }
+   ],
+   "steps": [
+    "Eigelb mit dem Zucker schaumig rühren, Vanille und Speisestärke dazugeben.",
+    "Sahne aufkochen und unter ständigem Rühren in die Eimasse gießen.",
+    "Im Wasserbad zur Rose abziehen: mit einem Holzlöffel langsam rühren, bis die Masse anfängt zu stocken. Sie ist fertig, wenn sie den Rücken des Löffels überzieht und beim Daraufblasen eine Rose entsteht."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "süß",
+    "zur Rose abziehen"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Zur Rose abziehen nicht zu heiß, sonst gerinnt das Eigelb. Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281889,
+   "updatedAt": 1798393281889,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "schokoladensosse-suess",
+   "title": "Schokoladensoße (Dessert)",
+   "source": "",
+   "art": "Backen",
+   "meal": "Dessert",
+   "time": 20,
+   "servings": 6,
+   "cuisine": "Deutsch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "",
+     "name": "Eigelb"
+    },
+    {
+     "amount": 90,
+     "unit": "g",
+     "name": "Roh-Rohr-Zucker"
+    },
+    {
+     "amount": 500,
+     "unit": "ml",
+     "name": "Sahne"
+    },
+    {
+     "amount": 110,
+     "unit": "g",
+     "name": "Kuvertüre"
+    }
+   ],
+   "steps": [
+    "Sahne aufkochen und die Kuvertüre darin schmelzen.",
+    "Eigelb mit dem Zucker schaumig rühren.",
+    "Heiße Schokosahne unter Rühren einrühren und im Wasserbad zur Rose abziehen (siehe Vanille-Sahne-Soße).",
+    "Im Kühlschrank auskühlen lassen."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "süß",
+    "zur Rose abziehen"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281890,
+   "updatedAt": 1798393281890,
+   "cookedCount": 0,
+   "lastCooked": null
+  },
+  {
+   "id": "sabayon",
+   "title": "Sabayon (Weinschaumsoße)",
+   "source": "",
+   "art": "Backen",
+   "meal": "Dessert",
+   "time": 15,
+   "servings": 4,
+   "cuisine": "Französisch",
+   "mealprep": false,
+   "equipment": [
+    "topf"
+   ],
+   "ingredients": [
+    {
+     "amount": 4,
+     "unit": "",
+     "name": "Eigelb"
+    },
+    {
+     "amount": 80,
+     "unit": "g",
+     "name": "Zucker (oder anderes Süßungsmittel)"
+    },
+    {
+     "amount": 250,
+     "unit": "ml",
+     "name": "Weißwein oder Sekt"
+    }
+   ],
+   "steps": [
+    "Alles in einer Metallschüssel mischen.",
+    "Im heißen Wasserbad cremig-schaumig aufschlagen, bis die Masse dicklich ist (ca. 5–8 Minuten).",
+    "Warm oder kalt servieren."
+   ],
+   "nutrition": null,
+   "status": "try",
+   "tags": [
+    "Soße",
+    "Soßen-Kochkurs",
+    "süß"
+   ],
+   "notes": "Aus dem Soßen-Kochkurs bei KochWERK Backnang (Herbst 2017). Portionszahl geschätzt.",
+   "photo": null,
+   "parentId": null,
+   "author": "Claude",
+   "createdAt": 1798393281891,
+   "updatedAt": 1798393281891,
+   "cookedCount": 0,
+   "lastCooked": null
   }
  ]
 }
